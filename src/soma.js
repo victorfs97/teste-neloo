@@ -1,1 +1,1 @@
-export const soma = 2;
+export const soma = 1; // escrito no Neloo
